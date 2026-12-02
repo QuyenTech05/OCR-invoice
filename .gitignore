@@ -11,7 +11,7 @@
 *.cb
 *.cb2
 .*.lb
-
+README_TRADITIONAL.md
 ## Intermediate documents:
 *.dvi
 *.xdv
